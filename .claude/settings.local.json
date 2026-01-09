@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wget:*)",
+      "Bash(curl:*)",
+      "Bash(apt-cache search:*)",
+      "Bash(dpkg -L:*)",
+      "Bash(unzip:*)",
+      "Bash(export PATH=$PATH:/home/daskis/jade/gradle-8.5/bin)",
+      "Bash(gradle wrapper:*)",
+      "Bash(sudo apt-get update:*)",
+      "Bash(sudo apt-get install:*)",
+      "Bash(chmod:*)",
+      "Bash(find:*)",
+      "Bash(java:*)",
+      "Bash(/home/daskis/jade/gradle-8.5/bin/gradle wrapper:*)",
+      "Bash(./gradle-8.5/bin/gradle wrapper:*)",
+      "Bash(./gradlew build:*)",
+      "Bash(./gradlew runPingPong:*)",
+      "Bash(pkill:*)"
+    ]
+  }
+}
